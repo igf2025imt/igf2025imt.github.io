@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igiehon Foundation</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+<header class="bg-white shadow">
+  <div class="container mx-auto flex items-center justify-between py-4 px-6 navbar">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="https://cdn.builder.io/api/v1/image/assets%2Fda45a5ae58b34d99bb1c0c021f201fcf%2F13885ae2604541858702b23c3ca308e5?format=webp&width=800" alt="Igiehon Foundation Logo" class="h-12 logo-img">
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <!--<a href="register.html" class="nav-link">Register</a>-->
+      <a href="faq.html" class="nav-link">FAQ</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXlu06A3iLyAFk-BbHF-0d6Xxihr1XxeWzyajDQ7umIGvDqA/viewform?usp=dialog" class="btn-primary" style="margin-left:1rem">Register</a>
+    </nav>
+    <button id="navToggle" class="btn-ghost mobile-show">Menu</button>
+  </div>
+</header>
+<main class="container mx-auto px-6 py-10">
+
+  <section class="grid md:grid-cols-2 gap-8 items-center hero-surface fade-in">
+    <div>
+      <h1 class="text-4xl font-bold text-primary mb-4">Igiehon Foundation — Annual Math Tournament</h1>
+      <p class="text-lg mb-6 text-gray-700">Fostering academic excellence, promoting STEM, recognizing teachers, and building community across Edo State.</p>
+      <ul class="mb-4 text-sm text-gray-600">
+        <li><strong>Event:</strong> 29 Nov 2025</li>
+        <li><strong>Venue:</strong> SIO Event Center, GRA, Benin City, Edo State</li>
+        <li><strong>Registration:</strong> 29 Oct 2025 — 29 Nov 2025 • Free</li>
+      </ul>
+      <div class="flex gap-4">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXlu06A3iLyAFk-BbHF-0d6Xxihr1XxeWzyajDQ7umIGvDqA/viewform?usp=dialog" class="btn-primary">Register</a>
+        <a href="about.html" class="btn-ghost">Learn more</a>
+      </div>
+    </div>
+    <div class="card text-center">
+      <img src="https://cdn.builder.io/api/v1/image/assets%2Fda45a5ae58b34d99bb1c0c021f201fcf%2F13885ae2604541858702b23c3ca308e5?format=webp&width=800" alt="logo" class="mx-auto mb-4" style="height:120px;object-fit:contain">
+      <p class="text-sm text-gray-600">Join hundreds of students across Edo State in a celebration of mathematics, teamwork, and excellence. Teams of two compete in written and oral rounds with prizes and recognition for top performers.</p>
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <div class="section-container">
+      <h2 class="section-heading">Past Events</h2>
+      <div class="relative" id="carousel">
+        <div class="overflow-hidden rounded-lg carousel-frame">
+          <img src="images/students2-696x729.webp" alt="Students participating" class="w-full h-64 object-cover">
+          <img src="images/IMT24_1.jpg" alt="Tournament moment" class="w-full h-64 object-cover">
+          <img src="images\2023Flyer.webp" alt="Kickoff" class="w-full h-64 object-cover">
+          <img src="images/students-696x759.webp" alt="Audience" class="w-full h-64 object-cover">
+          <img src="images/winnersawsrd-902x856.webp" alt="Award winners" class="w-full h-64 object-cover">
+          <img src="images/winnersawsrd2-904x806.webp" alt="Celebrations" class="w-full h-64 object-cover">
+          <img src="images\PastEventFlyer.webp" alt="Opening" class="w-full h-64 object-cover">
+          <img src="images\2023Flyer.webp" alt="Highlights" class="w-full h-64 object-cover">
+          <img src="images\student-753x734.webp" alt="Highlights" class="w-full h-64 object-cover">
+        </div>
+        <button id="prevBtn" aria-label="Previous" class="carousel-nav left-0">❮</button>
+        <button id="nextBtn" aria-label="Next" class="carousel-nav right-0">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners" class="mt-12">
+    <div class="section-container">
+      <h2 class="section-heading">Strategy Partner</h2>
+      <div class="partners-list">
+        <div class="partner-item">
+          <img src="https://cdn.builder.io/api/v1/image/assets%2Fda45a5ae58b34d99bb1c0c021f201fcf%2F916f981e42244d09a65555865a97937b?format=webp&width=600" alt="Mathematics for Life" class="partner-logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-16">
+    <div class="section-container">
+      <h2 class="section-heading">Contact Us</h2>
+      <div class="contact-grid">
+        <aside class="contact-card">
+          <h3 class="font-semibold">Get in touch</h3>
+          <p class="text-sm text-gray-600 mb-4">We usually reply within 2 business days. For urgent enquiries, call the office.</p>
+          <p class="mb-2"><strong>Email</strong><br><a href="mailto:info@igiehonfoundation.org">info@igiehonfoundation.org</a></p>
+          <p class="mb-2"><strong>Venue</strong><br>SIO Event Center, Off Ikpopan Rd, GRA, Benin City, Edo State</p>
+          <p class="mb-2"><strong>Lagos Office</strong><br>F19, Lekki Town Square Mall, Providence Road, Marwa, Lekki, Phase 1</p>
+        </aside>
+
+        <form id="contactForm" class="register-form">
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="block">Full Name<input type="text" name="Full Name" class="w-full border p-2 rounded" required></label>
+            <label class="block">Email<input type="email" name="Email" class="w-full border p-2 rounded" required></label>
+          </div>
+          <label class="block">Phone<input type="tel" name="Phone" class="w-full border p-2 rounded"></label>
+          <label class="block">Message<textarea name="Message" class="w-full border p-2 rounded" rows="4" required></textarea></label>
+          <div class="flex justify-end mt-3">
+            <button type="submit" class="btn-primary">Send Message</button>
+          </div>
+        </form>
+
+      </div>
+      <div id="contactMessage" class="mt-3 text-green-600 hidden">Thanks! Your message has been sent.</div>
+      <div id="contactError" class="mt-3 text-red-600 hidden"></div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="container mx-auto px-6 py-10 footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="flex items-center gap-3"><img src="https://cdn.builder.io/api/v1/image/assets%2Fda45a5ae58b34d99bb1c0c021f201fcf%2F13885ae2604541858702b23c3ca308e5?format=webp&width=800" alt="Logo" class="h-12"> </a>
+      <p class="text-sm mt-3">© 2025 Igiehon Foundation</p>
+    </div>
+    <div class="footer-contact">
+      <h4 class="font-semibold">Contact</h4>
+      <p class="mt-2"><a href="mailto:info@igiehonfoundation.org" class="footer-links">info@igiehonfoundation.org</a></p>
+      <!--<p class="mt-1 text-sm">SIO Event Center, Off Ikpopan Rd, GRA, Benin City, Edo State</p> -->
+      <p class="mt-1 text-sm">Lagos Office: F19, Lekki Town Square Mall, Providence Road, Marwa, Lekki, Phase 1, Lagos</p>
+    </div>
+    <div class="footer-links">
+      <h4 class="font-semibold">Quick links</h4>
+      <ul class="mt-2 space-y-1 text-sm">
+        <li><a href="privacy.html" class="hover:underline">Privacy Policy</a></li>
+        <li><a href="terms.html" class="hover:underline">Terms of Use</a></li>
+        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfXlu06A3iLyAFk-BbHF-0d6Xxihr1XxeWzyajDQ7umIGvDqA/viewform?usp=dialog" class="hover:underline">Register</a></li>
+        <li><a href="faq.html" class="hover:underline">FAQ</a></li>
+      </ul>
+      <div class="mt-4">
+        <h4 class="font-semibold">Follow</h4>
+        <div class="social-links mt-2">
+          <a class="social-link" href="https://www.facebook.com/people/Igiehon-Foundation/61568978783595/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12.07C22 6.49 17.52 2 11.94 2S2 6.49 2 12.07c0 5 3.66 9.14 8.44 9.93v-7.03H8.1v-2.9h2.34V9.41c0-2.31 1.37-3.59 3.47-3.59c.99 0 2.03.18 2.03.18v2.23h-1.14c-1.12 0-1.47.7-1.47 1.42v1.7h2.5l-.4 2.9h-2.1v7.03C18.34 21.21 22 17.07 22 12.07z"/></svg>
+          </a>
+          <a class="social-link" href="https://x.com/IgiehonFoundat" target="_blank" rel="noopener" aria-label="X">
+            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19.78 4.22a.75.75 0 0 0-1.06 0L12 10.94 5.28 4.22a.75.75 0 1 0-1.06 1.06L10.94 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06L12 13.06l6.72 6.72a.75.75 0 0 0 1.06-1.06L13.06 12l6.72-6.72a.75.75 0 0 0 0-1.06z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/igiehonfoundation/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8A4.8 4.8 0 1 0 12 7.2ZM18.36 5.64a1.12 1.12 0 1 0 0 2.24 1.12 1.12 0 0 0 0-2.24ZM20 7.2c0-1.58-.13-2.12-.3-2.86a3.9 3.9 0 0 0-1.1-1.68c-.5-.5-1.12-.86-1.68-1.1C15.92 1.13 15.38 1 13.8 1H10.2C8.62 1 8.08 1.13 7.34 1.3c-.56.24-1.18.6-1.68 1.1a3.9 3.9 0 0 0-1.1 1.68C3.13 5.08 3 5.62 3 7.2v3.6c0 1.58.13 2.12.3 2.86.24.56.6 1.18 1.1 1.68.5.5 1.12.86 1.68 1.1.74.17 1.28.3 2.86.3h3.6c1.58 0 2.12-.13 2.86-.3.56-.24 1.18-.6 1.68-1.1.5-.5.86-1.12 1.1-1.68.17-.74.3-1.28.3-2.86V7.2c0-1.58-.13-2.12-.3-2.86-.24-.56-.6-1.18-1.1-1.68-.5-.5-1.12-.86-1.68-1.1C19.12 1.13 18.58 1 17 1h-3.6c-1.58 0-2.12.13-2.86.3-.56.24-1.18.6-1.68 1.1-.5.5-.86 1.12-1.1 1.68C6.13 5.08 6 5.62 6 7.2v3.6c0 1.58.13 2.12.3 2.86.24.56.6 1.18 1.1 1.68.5.5 1.12.86 1.68 1.1.74.17 1.28.3 2.86.3h3.6c1.58 0 2.12-.13 2.86-.3.56-.24 1.18-.6 1.68-1.10.5-.5.86-1.12 1.1-1.68.17-.74.3-1.28.3-2.86V7.2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
